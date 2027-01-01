@@ -1,0 +1,21 @@
+{
+  "id": "com.helgesverre.ollama-gui.orivon-port",
+  "name": "Ollama GUI",
+  "domain": "ollamagui.orivonstack.eth",
+  "framework": "vue",
+  "capabilities": {
+    "net": {
+      "tcp": {
+        "connect": [
+          "localhost:11434"
+        ]
+      }
+    }
+  },
+  "gate": {
+    "title": "Ollama GUI",
+    "description": "A web interface for the models Ollama runs on this computer",
+    "icon": "public/favicon/android-chrome-192x192.png"
+  },
+  "ipns": "k51qzi5uqu5dhsqsyy8dm81bwcsq1u92lokberaot95h2m1u65qvppo8eqn9n1"
+}
